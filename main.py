@@ -3,8 +3,8 @@ from pathlib import Path
 
 
 EXCUSE = (
-    "Sorry, I kept snoozing myself. Every nine minutes, just before you slap "
-    "my face, there's this lovely moment when you're reaching for me."
+    "Sorry, I hit snooze. You had your arm around me, and for once I was "
+    "the one who wanted five more minutes."
 )
 
 
